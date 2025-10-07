@@ -1,0 +1,23 @@
+.min-eksterne-klasse {
+    color: blue;
+}
+
+
+.bg {
+    background-color: gray;
+}
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+
+p {
+    background-color: salmon;
+}
+
+
+p#lastParagraph {
+    background-color: aquamarine;
+}
